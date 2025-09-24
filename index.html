@@ -78,6 +78,20 @@
             color: #666;
             font-size: 0.9em;
         }
+        /* Estilos para celdas editables */
+        [contenteditable="true"] {
+            cursor: text;
+            transition: background-color 0.2s ease-in-out;
+        }
+        [contenteditable="true"]:hover {
+            outline: 1px dashed #00765e;
+            background-color: #f0fff0;
+        }
+        [contenteditable="true"]:focus {
+            outline: 2px solid #004c3f;
+            background-color: #e0f2f1;
+            box-shadow: 0 0 5px rgba(0, 76, 63, 0.3);
+        }
     </style>
 </head>
 <body>
@@ -100,600 +114,612 @@
             <!-- INTRODUCCIÓN -->
             <tr>
                 <td rowspan="2" class="bloque-td">INTRODUCCIÓN</td>
-                <td rowspan="2" class="escena-td">ESCENA 1: BIENVENIDA<br>(15 seg)</td>
+                <td rowspan="2" class="escena-td" contenteditable="true">ESCENA 1: BIENVENIDA<br>(15 seg)</td>
                 <td>1</td>
-                <td>Plano general - Fachada tienda Ripley, colaboradores caminando hacia la entrada, sonriendo.</td>
-                <td>"Bienvenidos a Ripley. Hacer las cosas bien es trabajo de todos."</td>
-                <td rowspan="2" class="vo-original-td">"¡Hola! Queremos darte la bienvenida a nuestro equipo en Ripley. Aquí, trabajar bien significa que cada uno de nosotros hace su parte... Queremos mostrarte cómo estas acciones no solo cuidan a Ripley, sino que te protegen a ti y hacen tu día a día más seguro."</td>
-                <td>¡Hola! Bienvenidos a Ripley.</td>
+                <td contenteditable="true">Plano general - Fachada tienda Ripley, colaboradores caminando hacia la entrada, sonriendo.</td>
+                <td contenteditable="true">"Bienvenidos a Ripley. Hacer las cosas bien es trabajo de todos."</td>
+                <td rowspan="2" class="vo-original-td" contenteditable="true">"¡Hola! Queremos darte la bienvenida a nuestro equipo en Ripley. Aquí, trabajar bien significa que cada uno de nosotros hace su parte... Queremos mostrarte cómo estas acciones no solo cuidan a Ripley, sino que te protegen a ti y hacen tu día a día más seguro."</td>
+                <td contenteditable="true">¡Hola! Bienvenidos a Ripley.</td>
             </tr>
             <tr>
                 <td>2</td>
-                <td>Plano medio - Juan y Salvador caminando juntos, sonriendo y conversando animadamente.</td>
-                <td>"Descubre cómo las buenas prácticas te protegen y dan seguridad."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Juan y Salvador caminando juntos, sonriendo y conversando animadamente.</td>
+                <td contenteditable="true">"Descubre cómo las buenas prácticas te protegen y dan seguridad."</td>
+                <td contenteditable="true"></td>
             </tr>
 
             <!-- ENTRADA Y SALIDA -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Los registros y revisiones te protegen de acusaciones falsas - es tu respaldo.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Los registros y revisiones te protegen de malos entendidos - es tu respaldo.</strong></td>
             </tr>
             <tr>
                 <td rowspan="9" class="bloque-td">ENTRADA Y SALIDA</td>
-                <td rowspan="3" class="escena-td">ESCENA 2: LLEGADA<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 2: LLEGADA<br>(15 seg)</td>
                 <td>3</td>
-                <td>Close-up - Letrero "Entrada Personal" claramente visible.</td>
-                <td>"Usa siempre la puerta de personal. Las cámaras registran tu llegada."</td>
-                <td rowspan="3" class="vo-original-td">"Siempre que llegues a trabajar, entra por la puerta de personal... Si traes contigo algún artículo... avísale al guardia al ingresar para que quede registrado. Así te cuidas y nos evitamos cualquier duda."</td>
-                <td>Entrada Personal: Tu primer paso seguro.</td>
+                <td contenteditable="true">Close-up - Letrero "Entrada Personal" claramente visible.</td>
+                <td contenteditable="true">"Usa siempre la puerta de personal para registrar tu llegada."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Siempre que llegues a trabajar, entra por la puerta de personal... Si traes contigo algún artículo... avísale al guardia al ingresar para que quede registrado. Así te aseguras una correcta ejecución del procedimiento."</td>
+                <td contenteditable="true">Entrada Personal: Tu primer paso seguro.</td>
             </tr>
             <tr>
                 <td>4</td>
-                <td>Plano medio - Juan y Salvador llegando a portería, saludando amablemente al guardia.</td>
-                <td>"Saluda al guardia, es parte de tu registro seguro."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Juan y Salvador llegando a portería, saludando amablemente al guardia.</td>
+                <td contenteditable="true">"Saluda al guardia, es parte de tu registro seguro."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>5</td>
-                <td>Plano detalle - Salvador mostrando una caja o bolso personal al guardia, quien lo registra.</td>
-                <td>"Si traes artículos de la tienda, regístralos al ingresar. Te cuida y evita dudas."</td>
-                <td></td>
+                <td contenteditable="true">Plano detalle - Salvador mostrando una caja o bolso personal al guardia, quien lo registra.</td>
+                <td contenteditable="true">"Si traes artículos de la tienda, regístralos al ingresar. Así te aseguras una correcta ejecución del procedimiento."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 3: COMPRAS<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 3: COMPRAS<br>(15 seg)</td>
                 <td>6</td>
-                <td>Plano medio - Juan comprando algo en la tienda durante su hora de almuerzo.</td>
-                <td>"Compra en tu horario de almuerzo."</td>
-                <td rowspan="3" class="vo-original-td">"Si decides hacer alguna compra en la tienda, te pedimos que lo hagas en tu horario de almuerzo. Una vez que tengas tu compra, llévala a portería para que la registren... no habrá ningún tipo de confusión. Es una práctica sencilla que te da total tranquilidad."</td>
-                <td>Tus compras: claras y registradas.</td>
+                <td contenteditable="true">Plano medio - Juan comprando algo en la tienda durante su hora de almuerzo.</td>
+                <td contenteditable="true">"Compra en tu horario de almuerzo."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Si decides hacer alguna compra en la tienda, te pedimos que lo hagas en tu horario de almuerzo. Una vez que tengas tu compra, llévala a portería para que la registren. Es una práctica sencilla que te da total tranquilidad."</td>
+                <td contenteditable="true">Tus compras: claras y registradas.</td>
             </tr>
             <tr>
                 <td>7</td>
-                <td>Plano general - Juan llevando su compra hacia portería, haciendo un gesto al guardia.</td>
-                <td>"Lleva tu compra a portería para su registro."</td>
-                <td></td>
+                <td contenteditable="true">Plano general - Juan llevando su compra hacia portería, haciendo un gesto al guardia.</td>
+                <td contenteditable="true">"Lleva tu compra a portería para su registro."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>8</td>
-                <td>Close-up - El guardia registrando la compra en su libreta o sistema, de forma amigable.</td>
-                <td>"Así el guardia sabe que es tuya, sin confusiones al salir."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - El guardia registrando la compra en su libreta o sistema, de forma amigable.</td>
+                <td contenteditable="true">"Así el guardia sabe que es tuya."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 4: SALIDA<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 4: SALIDA<br>(15 seg)</td>
                 <td>9</td>
-                <td>Plano general - Varios colaboradores saliendo ordenadamente por portería.</td>
-                <td>"Al salir, el guardia puede revisar tu bolso."</td>
-                <td rowspan="3" class="vo-original-td">"Al terminar tu jornada, el guardia puede pedirte revisar tu bolso. Esta revisión se hace con amabilidad... Así garantizamos que no haya malos entendidos y que nadie pueda acusarte falsamente... Es un respaldo para ti y para todo el equipo."</td>
-                <td>¡Hasta mañana! Salida segura.</td>
+                <td contenteditable="true">Plano general - Varios colaboradores saliendo ordenadamente por portería.</td>
+                <td contenteditable="true">"Al salir, el control de revisión es un procedimiento operativo estándar."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Al terminar tu jornada, la revisión es un procedimiento operativo. Su objetivo es asegurar el cumplimiento de nuestra normativa interna, cuidando tus pertenencias y las de la empresa."</td>
+                <td contenteditable="true">¡Hasta mañana! Salida segura.</td>
             </tr>
             <tr>
                 <td>10</td>
-                <td>Plano medio - El guardia revisando amablemente el bolso de Salvador, quien colabora con una sonrisa.</td>
-                <td>"Es una revisión amable, que nos protege a todos."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - El guardia revisando amablemente el bolso de Salvador, quien colabora con una sonrisa.</td>
+                <td contenteditable="true">"Es una revisión amable para cumplir con nuestra normativa."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>11</td>
-                <td>Plano general - Juan y Salvador despidiéndose del guardia, con un gesto de agradecimiento.</td>
-                <td>"Es tu respaldo ante acusaciones falsas. Sal de forma segura."</td>
-                <td></td>
+                <td contenteditable="true">Plano general - Juan y Salvador despidiéndose del guardia, con un gesto de agradecimiento.</td>
+                <td contenteditable="true">"Es una medida de transparencia para ti y para el equipo."</td>
+                <td contenteditable="true"></td>
             </tr>
 
             <!-- CUIDADO DE PRODUCTOS -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Si hay un problema, las cámaras y registros muestran la verdad - te respaldan.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Si hay un problema, las cámaras y registros aportan información para dar seguridad y transparencia.</strong></td>
             </tr>
             <tr>
                 <td rowspan="14" class="bloque-td">CUIDADO DE PRODUCTOS</td>
-                <td rowspan="2" class="escena-td">ESCENA 5: CÁMARAS<br>(10 seg)</td>
+                <td rowspan="2" class="escena-td" contenteditable="true">ESCENA 5: CÁMARAS<br>(10 seg)</td>
                 <td>12</td>
-                <td>Plano detalle - Una cámara de seguridad discretamente ubicada en el techo.</td>
-                <td>"Las cámaras nos cuidan a todos: clientes, productos y a ti."</td>
-                <td rowspan="2" class="vo-original-td">"Nuestras cámaras de seguridad están aquí para cuidarnos a todos... Si hay alguna situación... podemos revisar las grabaciones. Las cámaras nos ayudan a entender lo que pasó y a respaldar la verdad, dándonos seguridad y transparencia."</td>
-                <td>Cámaras: Tus ojos protectores.</td>
+                <td contenteditable="true">Plano detalle - Una cámara de seguridad discretamente ubicada en el techo.</td>
+                <td contenteditable="true">"Las cámaras nos cuidan a todos: clientes, productos y a ti. El personal autorizado puede revisarlas si es necesario."</td>
+                <td rowspan="2" class="vo-original-td" contenteditable="true">"Nuestras cámaras de seguridad están aquí para cuidarnos a todos... Si hay alguna situación, el personal autorizado puede revisar las grabaciones. Las cámaras nos ayudan a entender lo que pasó y a respaldar, dándonos seguridad y transparencia."</td>
+                <td contenteditable="true">Cámaras: Seguridad y Transparencia.</td>
             </tr>
             <tr>
                 <td>13</td>
-                <td>Plano general - Diferentes áreas de la tienda mostrando cámaras visibles.</td>
-                <td>"Ayudan a respaldar la verdad y dan transparencia."</td>
-                <td></td>
+                <td contenteditable="true">Plano general - Diferentes áreas de la tienda mostrando cámaras visibles.</td>
+                <td contenteditable="true">"Ayudan a respaldar las situaciones y dan transparencia."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 6: PROTEGER<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 6: PROTEGER<br>(10 seg)</td>
                 <td>14</td>
-                <td>Close-up - Salvador poniendo una alarma araña a una chaqueta de forma rápida y eficiente.</td>
-                <td>"Protege productos valiosos con alarmas araña."</td>
-                <td rowspan="3" class="vo-original-td">"Todos los productos de mayor valor cuentan con protecciones específicas... Al asegurarlos correctamente, evitamos que se pierdan o sean robados. Es un esfuerzo conjunto para mantener nuestro inventario seguro."</td>
-                <td>Productos seguros, clientes felices.</td>
+                <td contenteditable="true">Close-up - Salvador poniendo una alarma (tipo araña o la que corresponda al producto) a una chaqueta de forma rápida y eficiente.</td>
+                <td contenteditable="true">"Protege nuestros artículos con la alarma diseñada para cada tipo de producto."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Todos los productos de mayor valor cuentan con protecciones específicas... Al asegurarlos correctamente, evitamos que se pierdan o sean robados. Es un esfuerzo conjunto para mantener nuestro inventario seguro."</td>
+                <td contenteditable="true">Productos seguros, clientes felices.</td>
             </tr>
             <tr>
                 <td>15</td>
-                <td>Plano detalle - Productos de alto valor con cadenas de seguridad o sistemas de anclaje.</td>
-                <td>"Usa cadenas y vitrinas con alarma para mayor seguridad."</td>
-                <td></td>
+                <td contenteditable="true">Plano detalle - Productos de alto valor con lazos de seguridad o sistemas de anclaje.</td>
+                <td contenteditable="true">"Usa lazos y vitrinas con alarma para mayor seguridad."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>16</td>
-                <td>Plano medio - Juan cerrando cuidadosamente una vitrina con alarma.</td>
-                <td>"Asegúralos correctamente para evitar pérdidas y robos."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Juan cerrando cuidadosamente una vitrina con alarma.</td>
+                <td contenteditable="true">"Asegúralos correctamente para evitar pérdidas y robos."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 7: PRECIOS<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 7: PRECIOS<br>(10 seg)</td>
                 <td>17</td>
-                <td>Close-up - Salvador verificando que el precio en la etiqueta coincida con el cartel.</td>
-                <td>"Verifica que el precio del producto sea correcto."</td>
-                <td rowspan="3" class="vo-original-td">"Es crucial que cada producto tenga su precio correcto... Un precio mal puesto puede generar confusiones... Validemos siempre con el coordinador de precios y el personal de visual para que todo esté impecable."</td>
-                <td>Precios claros, sin sorpresas.</td>
+                <td contenteditable="true">Close-up - Salvador verificando que el precio en la etiqueta coincida con el cartel.</td>
+                <td contenteditable="true">"Verifica que el precio del producto sea correcto."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Es crucial que cada producto tenga su precio correcto... Un precio mal puesto puede generar confusiones... Validemos siempre con el coordinador de precios, el personal de visual y tu jefe comercial para que todo esté impecable."</td>
+                <td contenteditable="true">Precios claros, sin sorpresas.</td>
             </tr>
             <tr>
                 <td>18</td>
-                <td>Plano medio - Juan trabajando en equipo con coordinador de precios y visual.</td>
-                <td>"Coordina con visual y precios para evitar confusiones."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Juan trabajando en equipo con coordinador de precios, visual y jefe comercial.</td>
+                <td contenteditable="true">"Coordina con visual, precios y tu jefatura para evitar confusiones."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>19</td>
-                <td>Plano detalle - Un precio correctamente puesto y legible.</td>
-                <td>"Un precio correcto asegura una experiencia transparente al cliente."</td>
-                <td></td>
+                <td contenteditable="true">Plano detalle - Un precio correctamente puesto y legible.</td>
+                <td contenteditable="true">"Un precio correcto asegura una experiencia transparente al cliente."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 8: ROPA<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 8: ROPA<br>(10 seg)</td>
                 <td>20</td>
-                <td>Plano medio - Juan encontrando una prenda de ropa en el suelo y agachándose.</td>
-                <td>"Si ves ropa en el suelo, recógela."</td>
-                <td rowspan="3" class="vo-original-td">"Si por casualidad ves ropa en el suelo, te invitamos a recogerla y colgarla. La ropa nunca debe quedarse en el piso porque puede dañarse o ensuciarse. Cuidar nuestras prendas ayuda a mantenerlas impecables."</td>
-                <td>Ropa cuidada, siempre lista.</td>
+                <td contenteditable="true">Plano medio - Juan encontrando una prenda de ropa en el suelo y agachándose.</td>
+                <td contenteditable="true">"Si ves ropa en el suelo, recógela."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Si por casualidad ves ropa en el suelo, te invitamos a recogerla, colgarla o dejarla en el mueble de exhibición. La ropa nunca debe quedarse en el piso porque puede dañarse o ensuciarse. Cuidar nuestras prendas ayuda a mantenerlas impecables."</td>
+                <td contenteditable="true">Ropa cuidada, siempre lista.</td>
             </tr>
             <tr>
                 <td>21</td>
-                <td>Close-up - Juan levantando la ropa, mostrando que está limpia pero arrugada.</td>
-                <td>"La ropa en el piso se daña y ensucia."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Juan levantando la ropa, mostrando que está limpia pero arrugada.</td>
+                <td contenteditable="true">"La ropa en el piso se daña y ensucia."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>22</td>
-                <td>Plano medio - Juan colgando la ropa en su lugar, en un rack o barra.</td>
-                <td>"Cuélgala siempre para mantenerla impecable."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Juan colgando la ropa en su lugar o dejándola en el mueble de exhibición adecuado.</td>
+                <td contenteditable="true">"Déjala en el lugar adecuado para mantenerla impecable."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 9: MOVER<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 9: MOVER<br>(10 seg)</td>
                 <td>23</td>
-                <td>Plano general - Equipo descargando mercadería de un camión con cuidado.</td>
-                <td>"Manipula los productos con el mayor cuidado."</td>
-                <td rowspan="3" class="vo-original-td">"Al manipular productos... hazlo siempre con el mayor cuidado. Presta atención a las instrucciones de embalaje... Así evitamos daños y aseguramos que todo llegue en perfectas condiciones."</td>
-                <td>Manipulación: con la mejor atención.</td>
+                <td contenteditable="true">Plano general - Equipo descargando mercadería de un camión con cuidado.</td>
+                <td contenteditable="true">"Manipula los productos con el mayor cuidado."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Al manipular productos... hazlo siempre con el mayor cuidado. Presta atención a las instrucciones de embalaje... Así evitamos daños y aseguramos que todo llegue en perfectas condiciones."</td>
+                <td contenteditable="true">Manipulación: con la mejor atención.</td>
             </tr>
             <tr>
                 <td>24</td>
-                <td>Close-up - Leyendo las instrucciones de apilamiento en una caja ("Frágil").</td>
-                <td>"Sigue las instrucciones de embalaje para apilar."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Leyendo las instrucciones de apilamiento en una caja ("Frágil").</td>
+                <td contenteditable="true">"Sigue las instrucciones de embalaje para apilar."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>25</td>
-                <td>Plano medio - Apilando cajas según las instrucciones, mostrando buena técnica.</td>
-                <td>"Evita daños y asegura la calidad del producto."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Apilando cajas según las instrucciones, mostrando buena técnica.</td>
+                <td contenteditable="true">"Evita daños y asegura la calidad del producto."</td>
+                <td contenteditable="true"></td>
             </tr>
 
              <!-- PROBADORES -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Contar te da certeza absoluta - sabes exactamente qué pasó y cuándo.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Contar te da certeza absoluta - sabes exactamente qué pasó y cuándo.</strong></td>
             </tr>
             <tr>
                 <td rowspan="6" class="bloque-td">PROBADORES</td>
-                <td rowspan="3" class="escena-td">ESCENA 10: ANTES DE CLIENTES<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 10: ANTES DE CLIENTES<br>(15 seg)</td>
                 <td>26</td>
-                <td>Plano medio - Salvador abriendo probadores que estaban cerrados, mostrando que están vacíos.</td>
-                <td>"Revisa probadores antes de abrirlos, que estén vacíos."</td>
-                <td rowspan="3" class="vo-original-td">"Antes de abrir los probadores cada día, revisa siempre que estén completamente vacíos y que no haya quedado ninguna alarma olvidada... Así garantizamos un espacio seguro y ordenado."</td>
-                <td>Probadores: listos para tu prueba.</td>
+                <td contenteditable="true">Plano medio - Salvador abriendo probadores que estaban cerrados, mostrando que están vacíos.</td>
+                <td contenteditable="true">"Al iniciar tu jornada o en los cambios de turno, revisa que los probadores estén vacíos."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Antes de abrir los probadores en cada inicio de jornada o en los cambios de turno, revisa siempre que estén completamente vacíos y que no haya quedado ninguna alarma olvidada... Así garantizamos un espacio seguro y ordenado."</td>
+                <td contenteditable="true">Probadores: listos para tu prueba.</td>
             </tr>
             <tr>
                 <td>27</td>
-                <td>Close-up - Revisando el interior de un probador para asegurarse de que no haya alarmas.</td>
-                <td>"Asegúrate que no haya alarmas olvidadas o prendas."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Revisando el interior de un probador para asegurarse de que no haya alarmas.</td>
+                <td contenteditable="true">"Asegúrate que no haya alarmas olvidadas o prendas."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>28</td>
-                <td>Plano general - Probadores listos, limpios y ordenados.</td>
-                <td>"Garantiza un espacio seguro y ordenado."</td>
-                <td></td>
+                <td contenteditable="true">Plano general - Probadores listos, limpios y ordenados.</td>
+                <td contenteditable="true">"Garantiza un espacio seguro y ordenado."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 11: CON CLIENTES<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 11: CON CLIENTES<br>(15 seg)</td>
                 <td>29</td>
-                <td>Plano medio - Salvador contando las prendas con una clienta al entrar: "1, 2, 3 prendas".</td>
-                <td>"Cuenta las prendas con el cliente al entrar."</td>
-                <td rowspan="3" class="vo-original-td">"Cuando un cliente entra al probador, cuenta las prendas junto a él... Al salir, vuelve a contar para asegurar que la cantidad sea la misma. Contar te da la certeza absoluta de que todo está en orden."</td>
-                <td>Tu conteo: tu certeza.</td>
+                <td contenteditable="true">Plano medio - Salvador contando las prendas con una clienta al entrar: "1, 2, 3 prendas".</td>
+                <td contenteditable="true">"Cuenta las prendas con el cliente al entrar."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Cuando un cliente entra al probador, cuenta las prendas junto a él... Al salir, vuelve a contar para asegurar que la cantidad sea la misma. Si detectas una diferencia, informa a tu jefatura de inmediato. Contar te da la certeza absoluta de que todo está en orden."</td>
+                <td contenteditable="true">Tu conteo: tu certeza.</td>
             </tr>
             <tr>
                 <td>30</td>
-                <td>Close-up - Mostrando las alarmas puestas en cada prenda antes de que la clienta entre.</td>
-                <td>"Verifica que cada prenda tenga su alarma."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Mostrando las alarmas puestas en cada prenda antes de que la clienta entre.</td>
+                <td contenteditable="true">"Verifica que cada prenda tenga su alarma."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>31</td>
-                <td>Plano medio - Clienta saliendo, Salvador contando nuevamente las prendas.</td>
-                <td>"Al salir, vuelve a contar. La cantidad debe coincidir para tu certeza."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Clienta saliendo, Salvador contando nuevamente las prendas. Si hay una diferencia, debe avisar a su jefatura.</td>
+                <td contenteditable="true">"Al salir, vuelve a contar. Si la cantidad no coincide, avisa a tu jefatura con discreción."</td>
+                <td contenteditable="true"></td>
             </tr>
 
             <!-- EN LA CAJA -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Si algo sale mal después, tienes cómo demostrar que hiciste todo correctamente.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Si algo sale mal después, tienes cómo demostrar que hiciste todo correctamente.</strong></td>
             </tr>
             <tr>
                 <td rowspan="12" class="bloque-td">EN LA CAJA</td>
-                <td rowspan="3" class="escena-td">ESCENA 12: REVISAR PRODUCTOS<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 12: REVISAR PRODUCTOS<br>(15 seg)</td>
                 <td>32</td>
-                <td>Close-up - Salvador comparando el producto físico con la descripción y precio en pantalla.</td>
-                <td>"Verifica producto físico con descripción y precio en pantalla."</td>
-                <td rowspan="3" class="vo-original-td">"Cuando un cliente te entrega sus productos en caja, tómate un momento para verificar... Esto no es desconfiar, es cuidarte a ti mismo. Si después surge algún problema... tendrás cómo demostrar que hiciste todo correctamente."</td>
-                <td>Verificación: tu mejor respaldo.</td>
+                <td contenteditable="true">Close-up - Salvador comparando el producto físico con la descripción y precio en pantalla.</td>
+                <td contenteditable="true">"Verifica producto físico con descripción y precio en pantalla."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Cuando un cliente te entrega sus productos en caja, tómate un momento para verificar... Esto no es desconfiar, es cuidarte a ti mismo. Si después surge algún problema... tendrás cómo demostrar que hiciste todo correctamente."</td>
+                <td contenteditable="true">Verificación: tu mejor respaldo.</td>
             </tr>
             <tr>
                 <td>33</td>
-                <td>Plano detalle - El código del producto en el empaque coincidiendo con el código en el sistema.</td>
-                <td>"Es para cuidarte, no desconfiar."</td>
-                <td></td>
+                <td contenteditable="true">Plano detalle - El código del producto en el empaque coincidiendo con el código en el sistema.</td>
+                <td contenteditable="true">"Es para cuidarte, no desconfiar."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>34</td>
-                <td>Plano medio - Salvador escaneando los productos, con una expresión de atención.</td>
-                <td>"Así demuestras que hiciste todo correctamente."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Salvador escaneando los productos, con una expresión de atención.</td>
+                <td contenteditable="true">"Así demuestras que hiciste todo correctamente."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 13: ANTES DE ENTREGAR<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 13: ANTES DE ENTREGAR<br>(15 seg)</td>
                 <td>35</td>
-                <td>Close-up - Salvador comparando los productos ya escaneados con la boleta final.</td>
-                <td>"Antes de entregar, compara productos con la boleta."</td>
-                <td rowspan="3" class="vo-original-td">"Justo antes de entregar la compra, confirma que los productos que tienes en tus manos coincidan en cantidad y descripción con lo que indica la boleta. Este pequeño gesto final asegura que el cliente reciba exactamente lo que compró."</td>
-                <td>Tu entrega: completa y correcta.</td>
+                <td contenteditable="true">Close-up - Salvador comparando los productos ya escaneados con la boleta final.</td>
+                <td contenteditable="true">"Antes de entregar, compara productos con la boleta."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Justo antes de entregar la compra, confirma que los productos que tienes en tus manos coincidan en cantidad y descripción con lo que indica la boleta. Este pequeño gesto final asegura que el cliente reciba exactamente lo que compró."</td>
+                <td contenteditable="true">Tu entrega: completa y correcta.</td>
             </tr>
             <tr>
                 <td>36</td>
-                <td>Plano medio - Contando los productos verbalmente: "2 blusas, 1 pantalón".</td>
-                <td>"Confirma cantidad y descripción."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Contando los productos verbalmente: "2 blusas, 1 pantalón".</td>
+                <td contenteditable="true">"Confirma cantidad y descripción."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>37</td>
-                <td>Plano medio - Entregando los productos a una clienta satisfecha, quien se va contenta.</td>
-                <td>"Asegura que el cliente reciba exactamente lo que compró."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Entregando los productos a una clienta satisfecha, quien se va contenta.</td>
+                <td contenteditable="true">"Asegura que el cliente reciba exactamente lo que compró."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 14: CAMBIOS Y PUNTOS<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 14: TRANSACCIONES ESPECIALES<br>(15 seg)</td>
                 <td>38</td>
-                <td>Close-up - Clienta pidiendo un cambio o usando puntos.</td>
-                <td>"Para cambios o Rpuntos, siempre pide la cédula."</td>
-                <td rowspan="3" class="vo-original-td">"Para realizar cambios, emitir notas de crédito, o canjear Rpuntos, siempre solicita la cédula de identidad y verifica que corresponda a la persona presente. Es una medida clave para protegerte."</td>
-                <td>Tu cédula: tu identidad, tu protección.</td>
+                <td contenteditable="true">Close-up - Clienta pidiendo usar puntos, canjear una Gift Card, R-phone o hacer un Retiro en Tienda.</td>
+                <td contenteditable="true">"Para canje de puntos, Gift Cards, R-phone o Retiro en Tienda, siempre pide la cédula de identidad."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Para emitir notas de crédito, o canjear Rpuntos, R-phone, Gift Cards nominativas y en casos de RET en SAC, siempre solicita la cédula de identidad y verifica que corresponda a la persona presente. Es una medida clave para protegerte."</td>
+                <td contenteditable="true">Tu cédula: tu identidad, tu protección.</td>
             </tr>
             <tr>
                 <td>39</td>
-                <td>Plano medio - Cliente entregando su cédula de identidad a Salvador.</td>
-                <td>"Verifica que corresponda a la persona presente."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Cliente entregando su cédula de identidad a Salvador.</td>
+                <td contenteditable="true">"Verifica que corresponda a la persona presente."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>40</td>
-                <td>Close-up - Salvador verificando el nombre en la cédula con la información en el sistema.</td>
-                <td>"Es clave para tu protección y respaldo."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Salvador verificando el nombre en la cédula con la información en el sistema.</td>
+                <td contenteditable="true">"Es clave para tu protección y respaldo."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 15: FACTURAS<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 15: FACTURAS<br>(15 seg)</td>
                 <td>41</td>
-                <td>Plano medio - Cliente mencionando que necesita factura para su compra.</td>
-                <td>"Para facturas, pide la cédula y ROL de la empresa."</td>
-                <td rowspan="3" class="vo-original-td">"Para facturas, siempre pide la cédula de la persona y el ROL de la empresa. El SII es muy estricto... hacerlas bien desde el principio nos protege a todos. Si el cliente no está enrolado... derívalo a nuestro equipo de SAC."</td>
-                <td>Factura: con ROL, con seguridad.</td>
+                <td contenteditable="true">Plano medio - Cliente mencionando que necesita factura para su compra.</td>
+                <td contenteditable="true">"Para facturas, pide la cédula y ROL de la empresa."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Para facturas, siempre pide la cédula de la persona y el ROL de la empresa. El SII es muy estricto... hacerlas bien desde el principio nos protege a todos. Si el cliente no está enrolado... derívalo a nuestro equipo de SAC."</td>
+                <td contenteditable="true">Factura: con ROL, con seguridad.</td>
             </tr>
             <tr>
                 <td>42</td>
-                <td>Close-up - Salvador pidiendo amablemente: "Necesito la cédula y el ROL".</td>
-                <td>"El SII es estricto con las facturas."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Salvador pidiendo amablemente: "Necesito la cédula y el ROL".</td>
+                <td contenteditable="true">"El SII es estricto con las facturas."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>43</td>
-                <td>Close-up - Cliente entregando ambos documentos.</td>
-                <td>"Hazlas bien desde el inicio para evitar complicaciones."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Cliente entregando ambos documentos.</td>
+                <td contenteditable="true">"Hazlas bien desde el inicio para evitar contratiempos."</td>
+                <td contenteditable="true"></td>
             </tr>
 
             <!-- CÓDIGOS Y REGLAS -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Tus códigos y metas son tuyas - nadie más puede afectarlas.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Tu código es único, tus metas son solo tuyas. Con él, cada venta se registra y suma a tus objetivos.</strong></td>
             </tr>
             <tr>
                 <td rowspan="12" class="bloque-td">CÓDIGOS Y REGLAS</td>
-                <td rowspan="3" class="escena-td">ESCENA 16: TU CÓDIGO<br>(15 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 16: TU CÓDIGO<br>(15 seg)</td>
                 <td>44</td>
-                <td>Close-up - Salvador digitando su código personal, cubriéndolo discretamente.</td>
-                <td>"Tu código de vendedor es personal e intransferible."</td>
-                <td rowspan="3" class="vo-original-td">"Tu código de vendedor es personal e intransferible. Nadie más puede usarlo... Es tu respaldo en cada venta y protege tus metas y comisiones. Recuerda siempre iniciar y cerrar tu sesión."</td>
-                <td>Tu código: tu identidad, tu respaldo.</td>
+                <td contenteditable="true">Close-up - Salvador digitando su código personal, cubriéndolo discretamente.</td>
+                <td contenteditable="true">"Tu código de vendedor es personal e intransferible."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Tu código de vendedor es personal e intransferible. Nadie más puede usarlo... Es tu respaldo en cada venta y protege tus metas y comisiones. Recuerda siempre iniciar y cerrar tu sesión en todos los canales de venta."</td>
+                <td contenteditable="true">Tu código: tu identidad, tu respaldo.</td>
             </tr>
             <tr>
                 <td>45</td>
-                <td>Plano detalle - Pantalla mostrando "Vendedor: Salvador" o su código asignado.</td>
-                <td>"Protege tus metas y comisiones."</td>
-                <td></td>
+                <td contenteditable="true">Plano detalle - Pantalla mostrando "Vendedor: Salvador" o su código asignado.</td>
+                <td contenteditable="true">"Protege tus metas y comisiones."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>46</td>
-                <td>Close-up - Salvador finalizando la sesión al dejar la caja.</td>
-                <td>"Siempre inicia y cierra tu sesión. Es tu respaldo."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Salvador finalizando la sesión al dejar la caja.</td>
+                <td contenteditable="true">"Siempre inicia y cierra tu sesión en todos los canales de venta. Es tu respaldo."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 17: DATOS CLIENTE<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 17: DATOS CLIENTE<br>(10 seg)</td>
                 <td>47</td>
-                <td>Plano medio - Cliente presente en la caja, interactuando con Salvador.</td>
-                <td>"Siempre digita el RUT de la persona presente."</td>
-                <td rowspan="3" class="vo-original-td">"Siempre digita el RUT de la persona que está comprando... Si el cliente no desea dar sus datos, puedes usar los números genéricos... Lo importante es nunca usar tu propio RUT, el de un familiar o un colega."</td>
-                <td>RUT: La identidad de tu cliente.</td>
+                <td contenteditable="true">Plano medio - Cliente presente en la caja, interactuando con Salvador.</td>
+                <td contenteditable="true">"Siempre digita el RUT de la persona presente."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Siempre digita el RUT de la persona que está comprando... Si el cliente no desea dar sus datos, puedes usar los números genéricos... Lo importante es nunca usar tu propio RUT, el de un familiar o un colega."</td>
+                <td contenteditable="true">RUT: La identidad de tu cliente.</td>
             </tr>
             <tr>
                 <td>48</td>
-                <td>Close-up - Salvador digitando el RUT del cliente en el sistema.</td>
-                <td>"Si no lo da, usa números genéricos como '22222222-2'."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Salvador digitando el RUT del cliente en el sistema.</td>
+                <td contenteditable="true">"Si no lo da, usa los RUT genéricos o el documento de identificación si es extranjero."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>49</td>
-                <td>Close-up - Pantalla mostrando el cliente acumulando puntos en su cuenta.</td>
-                <td>"Nunca uses tu RUT o el de terceros. Mantén la transparencia."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Pantalla mostrando el cliente acumulando puntos en su cuenta.</td>
+                <td contenteditable="true">"Nunca uses tu RUT o el de terceros. Mantén la transparencia."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 18: OFERTAS<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 18: OFERTAS<br>(10 seg)</td>
                 <td>50</td>
-                <td>Close-up - Producto con etiqueta de precio OPEX claramente visible.</td>
-                <td>"Ofertas OPEX: exclusivas con Tarjeta Ripley."</td>
-                <td rowspan="3" class="vo-original-td">"Las ofertas OPEX son beneficios exclusivos para nuestros clientes que utilizan la Tarjeta Ripley... deben cargar al menos el 60% del valor... Recuerda que tu Tarjeta Ripley y los descuentos de funcionario son personales e intransferibles."</td>
-                <td>Tarjeta Ripley: Tu beneficio personal.</td>
+                <td contenteditable="true">Close-up - Producto con etiqueta de precio OPEX claramente visible.</td>
+                <td contenteditable="true">"Ofertas OPEX: exclusivas con Tarjeta Ripley."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Las ofertas OPEX son beneficios exclusivos para nuestros clientes que utilizan la Tarjeta Ripley... deben cargar al menos el 60% del valor... Recuerda que tu Tarjeta Ripley y los descuentos de funcionario son personales e intransferibles."</td>
+                <td contenteditable="true">Tarjeta Ripley: Tu beneficio personal.</td>
             </tr>
             <tr>
                 <td>51</td>
-                <td>Plano medio - Cliente pagando con su Tarjeta Ripley.</td>
-                <td>"Carga al menos el 60% en la tarjeta para validar."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Cliente pagando con su Tarjeta Ripley.</td>
+                <td contenteditable="true">"Carga al menos el 60% en la tarjeta para validar."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>52</td>
-                <td>Close-up - Pantalla del terminal mostrando "60% cargado a Tarjeta Ripley".</td>
-                <td>"Tu tarjeta y descuentos son personales e intransferibles."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Pantalla del terminal mostrando "60% cargado a Tarjeta Ripley".</td>
+                <td contenteditable="true">"Tu tarjeta y descuentos son personales e intransferibles."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 19: CUPONES<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 19: CUPONES<br>(10 seg)</td>
                 <td>53</td>
-                <td>Close-up - Un cupón de descuento físico o digital para captación.</td>
-                <td>"Cupones de captación: solo para clientes nuevos."</td>
-                <td rowspan="3" class="vo-original-td">"Los cupones de captación son un beneficio especial, exclusivos para nuestros clientes nuevos. Por otro lado, el código de captación se usa únicamente para ver si el cliente tiene ofertas... no para ajustar saldos o bajar precios."</td>
-                <td>Cupones y Códigos: Para clientes nuevos.</td>
+                <td contenteditable="true">Close-up - Un cupón de descuento físico o digital para captación.</td>
+                <td contenteditable="true">"Cupones de captación: solo para clientes nuevos."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Los cupones de captación son un beneficio especial, exclusivos para nuestros clientes nuevos. Por otro lado, el código de captación se usa únicamente para ver si el cliente tiene ofertas... no para ajustar saldos o bajar precios. Recuerda que los beneficios son personales."</td>
+                <td contenteditable="true">Cupones y Códigos: Para clientes nuevos.</td>
             </tr>
             <tr>
                 <td>54</td>
-                <td>Plano medio - Salvador explicando a un cliente nuevo cómo usar el cupón.</td>
-                <td>"El código de captación es para ofertas o nuevos clientes."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Salvador explicando a un cliente nuevo cómo usar el cupón.</td>
+                <td contenteditable="true">"El código de captación es para ofertas o nuevos clientes."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>55</td>
-                <td>Close-up - El sistema mostrando la activación de un beneficio para "Cliente Nuevo".</td>
-                <td>"No lo uses para ajustar saldos o bajar precios. Úsalos correctamente."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - El sistema mostrando la activación de un beneficio para "Cliente Nuevo".</td>
+                <td contenteditable="true">"No lo uses para ajustar saldos o bajar precios. Úsalos correctamente."</td>
+                <td contenteditable="true"></td>
             </tr>
 
             <!-- DOCUMENTOS -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Todo registrado y en su lugar correcto - sin confusiones ni responsabilidades extras.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Todo registrado y en su lugar correcto - sin confusiones ni responsabilidades extras.</strong></td>
             </tr>
             <tr>
-                <td rowspan="12" class="bloque-td">DOCUMENTOS</td>
-                <td rowspan="3" class="escena-td">ESCENA 20: BOLSAS<br>(10 seg)</td>
+                <td rowspan="13" class="bloque-td">DOCUMENTOS</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 20: BOLSAS<br>(10 seg)</td>
                 <td>56</td>
-                <td>Close-up - Salvador mostrando una bolsa pequeña de Ripley.</td>
-                <td>"Cada bolsa tiene su código según el tamaño."</td>
-                <td rowspan="3" class="vo-original-td">"Cada bolsa tiene su propio código según su tamaño. Es importante que siempre escanees el código que corresponde... Es un detalle simple que nos ayuda a mantener el control de nuestro inventario."</td>
-                <td>Bolsas: el tamaño correcto.</td>
+                <td contenteditable="true">Close-up - Salvador mostrando una bolsa pequeña de Ripley.</td>
+                <td contenteditable="true">"Cada bolsa tiene su código según el tamaño."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Cada bolsa tiene su propio código según su tamaño. Es importante que siempre escanees el código que corresponde... Es un detalle simple que nos ayuda a mantener el control de nuestro inventario."</td>
+                <td contenteditable="true">Bolsas: el tamaño correcto.</td>
             </tr>
             <tr>
                 <td>57</td>
-                <td>Close-up - Escaneando el código de la "bolsa pequeña" en el sistema.</td>
-                <td>"Escanea siempre el código correcto: chica, mediana, grande."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Escaneando el código de la "bolsa pequeña" en el sistema.</td>
+                <td contenteditable="true">"Escanea siempre el código correcto: chica, mediana, grande."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>58</td>
-                <td>Close-up - Salvador mostrando una bolsa mediana y luego una grande, escaneando el código.</td>
-                <td>"Ayuda a controlar inventario y registrar la venta."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Salvador mostrando una bolsa mediana y luego una grande, escaneando el código.</td>
+                <td contenteditable="true">"Ayuda a controlar inventario y registrar la venta."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 21: TESORERÍA<br>(10 seg)</td>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 21: TESORERÍA<br>(10 seg)</td>
                 <td>59</td>
-                <td>Close-up - Varios vouchers (notas de crédito, puntos, etc.) organizados.</td>
-                <td>"Vouchers de notas de crédito, puntos, avances: a tesorería."</td>
-                <td rowspan="3" class="vo-original-td">"Todos los vouchers importantes... deben ser entregados en tesorería con sus respectivos respaldos al final del día. Es fundamental que los guardes cuidadosamente y no los descartes."</td>
-                <td>Vouchers: a Tesorería al final del día.</td>
+                <td contenteditable="true">Close-up - Varios vouchers (notas de crédito, puntos, etc.) organizados.</td>
+                <td contenteditable="true">"Los vouchers de notas de crédito, puntos o avances, entrégalos a Tesorería al final de tu turno."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Todos los vouchers importantes... deben ser entregados en tesorería con sus respectivos respaldos al final del turno. Ten en cuenta la excepción: los documentos de Tarjeta Ripley se gestionan directamente en el Centro de Servicios."</td>
+                <td contenteditable="true">Vouchers: a Tesorería al final del turno.</td>
             </tr>
             <tr>
                 <td>60</td>
-                <td>Plano medio - Salvador llevando los papeles en una carpeta hacia el área de tesorería.</td>
-                <td>"Entrégalos con sus respaldos al final del día."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Salvador llevando los papeles a Tesorería, pero separando uno de Tarjeta Ripley para llevarlo al Centro de Servicios.</td>
+                <td contenteditable="true">"Recuerda la excepción: los documentos de Tarjeta Ripley van al Centro de Servicios."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>61</td>
-                <td>Plano medio - Entregando los documentos en tesorería.</td>
-                <td>"Guárdalos cuidadosamente, son documentos clave."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Entregando los documentos en tesorería.</td>
+                <td contenteditable="true">"Guárdalos cuidadosamente, son documentos clave."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 22: PERDIDOS<br>(10 seg)</td>
+                <td rowspan="4" class="escena-td" contenteditable="true">ESCENA 22: PERDIDOS<br>(10 seg)</td>
                 <td>62</td>
-                <td>Plano medio - Juan encontrando una billetera en el suelo, la recoge con cuidado.</td>
-                <td>"Si encuentras algo perdido, llévalo a seguridad."</td>
-                <td rowspan="3" class="vo-original-td">"Si encuentras algo perdido... llévaselos siempre a seguridad. Ellos son los encargados de gestionarlos... Nunca retengas objetos ajenos, es mejor entregarlos a seguridad para su correcta custodia."</td>
-                <td>Objetos perdidos: a Seguridad.</td>
+                <td contenteditable="true">Plano medio - Juan encontrando una billetera en el suelo, la recoge con cuidado.</td>
+                <td contenteditable="true">"Si encuentras algo perdido, entrégalo a Seguridad para su custodia."</td>
+                <td rowspan="4" class="vo-original-td" contenteditable="true">"Si encuentras algo perdido, entrégalo a Seguridad o déjalo en un lugar seguro para su custodia. Nunca retengas objetos ajenos. Los documentos deben entregarse para resguardo; En el caso de una Tarjeta Ripley debe derivarse directamente al Centro de Servicios tu tienda (CC.SS)"</td>
+                <td contenteditable="true">Objetos perdidos: a Seguridad.</td>
             </tr>
             <tr>
-                <td>63</td>
-                <td>Plano medio - Juan llevando la billetera directamente a seguridad.</td>
-                <td>"Ellos gestionan la devolución a sus dueños."</td>
-                <td></td>
+                 <td>63</td>
+                 <td contenteditable="true">Close-up - Una Tarjeta Ripley encontrada en el suelo.</td>
+                 <td contenteditable="true">"Si es una Tarjeta Ripley, llévala directamente al Centro de Servicios."</td>
+                 <td contenteditable="true">Tarjeta Ripley: al Centro de Servicios.</td>
             </tr>
             <tr>
                 <td>64</td>
-                <td>Plano medio - El guardia recibiendo el objeto perdido, registrándolo.</td>
-                <td>"Nunca retengas objetos ajenos, es mejor entregarlos."</td>
-                <td></td>
+                <td contenteditable="true">Plano medio - Juan llevando la billetera directamente a seguridad.</td>
+                <td contenteditable="true">"Ellos gestionan la devolución a sus dueños."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 23: CAJA LIMPIA<br>(5 seg)</td>
                 <td>65</td>
-                <td>Plano general - Terminal de caja limpio y ordenado, sin productos encima.</td>
-                <td>"Tu área de caja debe estar limpia y ordenada."</td>
-                <td rowspan="3" class="vo-original-td">"Tu área de caja siempre debe estar limpia y ordenada, sin productos ni líquidos encima del terminal. Un espacio de trabajo organizado no solo es más seguro, sino que también contribuye a tu eficiencia."</td>
-                <td>Tu caja: tu espacio, tu orden.</td>
+                <td contenteditable="true">Plano medio - El guardia recibiendo el objeto perdido, registrándolo.</td>
+                <td contenteditable="true">"Nunca retengas objetos ajenos, es mejor entregarlos."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 23: CAJA LIMPIA<br>(5 seg)</td>
                 <td>66</td>
-                <td>Close-up - Superficie limpia de la caja, sin líquidos ni objetos personales.</td>
-                <td>"Sin productos ni líquidos encima del terminal."</td>
-                <td></td>
+                <td contenteditable="true">Plano general - Terminal de caja limpio y ordenado, sin productos encima.</td>
+                <td contenteditable="true">"Tu área de caja debe estar limpia y ordenada."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Tu área de caja siempre debe estar limpia y ordenada, sin productos ni líquidos encima del terminal. Nunca dejes líquidos o material inflamable cerca de fuentes eléctricas. Un espacio de trabajo organizado no solo es más seguro, sino que también contribuye a tu eficiencia."</td>
+                <td contenteditable="true">Tu caja: tu espacio, tu orden.</td>
             </tr>
             <tr>
                 <td>67</td>
-                <td>Plano medio - Salvador manteniendo su área de trabajo organizada.</td>
-                <td>"Contribuye a tu eficiencia y a la buena imagen."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Superficie limpia de la caja, sin líquidos, objetos personales o material inflamable cerca.</td>
+                <td contenteditable="true">"Sin productos, líquidos o material inflamable cerca del terminal."</td>
+                <td contenteditable="true"></td>
+            </tr>
+            <tr>
+                <td>68</td>
+                <td contenteditable="true">Plano medio - Salvador manteniendo su área de trabajo organizada.</td>
+                <td contenteditable="true">"Contribuye a tu eficiencia y a la buena imagen."</td>
+                <td contenteditable="true"></td>
             </tr>
 
             <!-- PRODUCTOS ESPECIALES -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Cumplir estas reglas evita que te acusen de irregularidades.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Cumplir estas reglas evita que te asocien a irregularidades.</strong></td>
             </tr>
             <tr>
-                <td rowspan="9" class="bloque-td">PRODUCTOS ESPECIALES</td>
-                <td rowspan="3" class="escena-td">ESCENA 24: APRE<br>(10 seg)</td>
-                <td>68</td>
-                <td>Plano medio - Cliente preguntando a Salvador por un producto con etiqueta APRE.</td>
-                <td>"Precios APRE: solo para productos de segunda selección."</td>
-                <td rowspan="3" class="vo-original-td">"Los precios APRE son exclusivos para productos de segunda selección... avisa a tu jefe para que le asigne el precio especial APRE... Es fundamental escanear siempre el código APRE correcto para la venta."</td>
-                <td>APRE: Segunda selección, precio especial.</td>
-            </tr>
-            <tr>
+                <td rowspan="10" class="bloque-td">PRODUCTOS ESPECIALES</td>
+                <td rowspan="4" class="escena-td" contenteditable="true">ESCENA 24: APRE<br>(15 seg)</td>
                 <td>69</td>
-                <td>Salvador verificando que la etiqueta del producto dice "Segunda Selección".</td>
-                <td>"Si lo identificas, avisa a tu jefe para asignar precio especial."</td>
-                <td></td>
+                <td contenteditable="true">Plano detalle de un producto con una pequeña imperfección (ej. caja dañada). Se sobreimprime el texto "Artículo Precio Rebajado".</td>
+                <td contenteditable="true">"APRE significa Artículo con Precio Rebajado. Son productos seleccionados por el Jefe Comercial que tienen detalles, pero están en perfectas condiciones para la venta."</td>
+                <td rowspan="4" class="vo-original-td" contenteditable="true">"El proceso APRE inicia con una preselección del Jefe Comercial. Luego, el Jefe de Prevención de Pérdidas revisa el producto y su código. Finalmente, la Gerencia da el visto bueno para que el artículo sea etiquetado y puesto a la venta en su zona especial."</td>
+                <td contenteditable="true">APRE: Oportunidades únicas.</td>
             </tr>
             <tr>
                 <td>70</td>
-                <td>Plano medio - Cliente comprando el producto APRE, Salvador escaneando el código correcto.</td>
-                <td>"Escanea el código APRE correcto, no lo uses para bajar precios normales."</td>
-                <td></td>
+                <td contenteditable="true">El Jefe de Prevención de Pérdidas revisa la preselección y el código del producto en una tablet.</td>
+                <td contenteditable="true">"A continuación, el Jefe de Prevención de Pérdidas revisa que el producto y su código cumplan con los requisitos."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 25: MERMA<br>(10 seg)</td>
                 <td>71</td>
-                <td>Plano medio - Productos dañados siendo colocados en un contenedor para merma.</td>
-                <td>"Productos de merma deben destruirse completamente."</td>
-                <td rowspan="3" class="vo-original-td">"Los productos que... se catalogan como merma deben ser destruidos en su totalidad. Es muy importante que nunca retires partes o piezas... avisa a tu jefatura para que se gestione correctamente."</td>
-                <td>Merma: Destrucción completa.</td>
+                <td contenteditable="true">La Gerente de área revisa el producto y da el "check" final de aprobación.</td>
+                <td contenteditable="true">"Con esa validación, la Gerencia da la aprobación final para que el producto sea clasificado como APRE."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>72</td>
-                <td>Close-up - Un producto siendo destruido completamente (ej. rasgado).</td>
-                <td>"Nunca retires partes o piezas. Así evitas dudas."</td>
-                <td></td>
+                <td contenteditable="true">Un asesor coloca la etiqueta roja, verificando que corresponda al producto, y lo ubica en la zona especial.</td>
+                <td contenteditable="true">"Finalmente, se etiqueta y ubica en su zona. Asegúrate siempre que la etiqueta corresponda al producto correcto."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 25: MERMA<br>(15 seg)</td>
                 <td>73</td>
-                <td>Plano general - Área de merma ordenada y segregada.</td>
-                <td>"Separa productos dañados en la zona designada y avisa a jefatura."</td>
-                <td></td>
+                <td contenteditable="true">Montaje rápido de productos no aptos para la venta: un juguete roto, una caja vencida, un electrodoméstico dañado.</td>
+                <td contenteditable="true">"La merma son productos que no pueden ser vendidos por estar dañados, vencidos o inutilizables."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Los productos que se catalogan como merma no están aptos para la venta. Son seleccionados por el Jefe Comercial y el Jefe de Prevención de Pérdidas autoriza su baja y destrucción total. Nunca retires partes o piezas de estos artículos."</td>
+                <td contenteditable="true">Merma: Destrucción completa.</td>
             </tr>
             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 26: DESPACHOS<br>(10 seg)</td>
                 <td>74</td>
-                <td>Close-up - Una guía de despacho visible junto a los productos.</td>
-                <td>"Productos de despacho: solo se entregan con guía."</td>
-                <td rowspan="3" class="vo-original-td">"Los productos para despacho solo deben ser entregados si cuentan con la guía de despacho emitida... Si un cliente... quiere llevarse el producto de inmediato, no lo entregues sin antes regularizar la venta."</td>
-                <td>Despachos: Solo con guía.</td>
+                <td contenteditable="true">El Jefe Comercial le muestra un producto dañado al Jefe de Prevención de Pérdidas, quien lo revisa y asiente.</td>
+                <td contenteditable="true">"Tu Jefe Comercial los selecciona y el Jefe de Prevención de Pérdidas autoriza su destrucción."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>75</td>
-                <td>Plano medio - Salvador verificando la guía de despacho antes de entregar un producto.</td>
-                <td>"Si un cliente se arrepiente, no lo entregues sin regularizar."</td>
-                <td></td>
+                <td contenteditable="true">Close-up de un producto siendo destruido completamente (ej. rasgado, inutilizado).</td>
+                <td contenteditable="true">"Nunca retires partes o piezas de estos productos."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 26: DESPACHOS<br>(10 seg)</td>
                 <td>76</td>
-                <td>Close-up - Pantalla mostrando "No entregar sin guía" o mensaje similar.</td>
-                <td>"Sin guía válida, el producto no se entrega. Evita pérdidas de stock."</td>
-                <td></td>
+                <td contenteditable="true">Close-up - Una guía de despacho visible junto a los productos.</td>
+                <td contenteditable="true">"Productos de despacho: solo se entregan con guía."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Los productos para despacho solo deben ser entregados si cuentan con la guía de despacho emitida... Si un cliente... quiere llevarse el producto de inmediato, no lo entregues sin antes regularizar la venta."</td>
+                <td contenteditable="true">Despachos: Solo con guía.</td>
+            </tr>
+            <tr>
+                <td>77</td>
+                <td contenteditable="true">Plano medio - Salvador verificando la guía de despacho antes de entregar un producto.</td>
+                <td contenteditable="true">"Si un cliente se arrepiente, no lo entregues sin regularizar."</td>
+                <td contenteditable="true"></td>
+            </tr>
+            <tr>
+                <td>78</td>
+                <td contenteditable="true">Close-up - Pantalla mostrando "No entregar sin guía" o mensaje similar.</td>
+                <td contenteditable="true">"Sin guía válida, el producto no se entrega. Evita pérdidas de stock."</td>
+                <td contenteditable="true"></td>
             </tr>
 
             <!-- CIERRE MOTIVACIONAL -->
             <tr class="mensaje-clave">
-                <td colspan="7">🔑 <strong>Mensaje Clave:</strong> Las reglas no son restricciones - son herramientas que te protegen y te dan seguridad.</td>
+                <td colspan="7">🔑 <strong contenteditable="true">Mensaje Clave: Las reglas no son restricciones - son herramientas que te protegen y te dan seguridad.</strong></td>
             </tr>
             <tr>
                 <td rowspan="6" class="bloque-td">CIERRE MOTIVACIONAL</td>
-                <td rowspan="3" class="escena-td">ESCENA 27: EQUIPO<br>(10 seg)</td>
-                <td>77</td>
-                <td>Plano general - Todo el equipo de Ripley trabajando coordinadamente.</td>
-                <td>"Cuando todos hacemos las cosas bien, todos ganamos."</td>
-                <td rowspan="3" class="vo-original-td">"Cuando todos hacemos las cosas bien, todos ganamos... Recuerda que cada regla existe para protegerte a ti, no para molestarte. Son herramientas que te cuidan, te respaldan y te dan seguridad."</td>
-                <td>Trabajo en equipo: Juntos hacemos la diferencia.</td>
-            </tr>
-            <tr>
-                <td>78</td>
-                <td>Plano medio - Juan y Salvador colaborando, sonriendo y chocando las manos.</td>
-                <td>"Las reglas existen para protegerte, no para molestarte."</td>
-                <td></td>
-            </tr>
-            <tr>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 27: EQUIPO<br>(10 seg)</td>
                 <td>79</td>
-                <td>Plano general - La tienda funcionando perfectamente, con un ambiente positivo y seguro.</td>
-                <td>"Son herramientas que te cuidan, respaldan y dan seguridad."</td>
-                <td></td>
+                <td contenteditable="true">Plano general - Todo el equipo de Ripley trabajando coordinadamente.</td>
+                <td contenteditable="true">"Cuando todos hacemos las cosas bien, todos ganamos."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"Cuando todos hacemos las cosas bien, todos ganamos... Recuerda que cada regla existe para protegerte a ti, no para molestarte. Son herramientas que te cuidan, te respaldan y te dan seguridad."</td>
+                <td contenteditable="true">Trabajo en equipo: Juntos hacemos la diferencia.</td>
             </tr>
-             <tr>
-                <td rowspan="3" class="escena-td">ESCENA 28: MENSAJE FINAL<br>(10 seg)</td>
+            <tr>
                 <td>80</td>
-                <td>Close-up - Juan y Salvador chocando puños con una sonrisa sincera.</td>
-                <td>"Tú también eres parte del cambio."</td>
-                <td rowspan="3" class="vo-original-td">"En Ripley, hacer las cosas bien es un compromiso de todos... estás protegiéndote a ti mismo, fortaleciendo a tu equipo y construyendo un lugar aún mejor para trabajar... ¡Gracias por ser parte del cambio!"</td>
-                <td>Tú también eres parte del cambio.</td>
+                <td contenteditable="true">Plano medio - Juan y Salvador colaborando, sonriendo y chocando las manos.</td>
+                <td contenteditable="true">"Las reglas existen para protegerte, no para molestarte."</td>
+                <td contenteditable="true"></td>
             </tr>
             <tr>
                 <td>81</td>
-                <td>Plano general - Logo Ripley en grande y llamativo.</td>
-                <td>"Al seguir estas reglas, te proteges y fortaleces al equipo."</td>
-                <td></td>
+                <td contenteditable="true">Plano general - La tienda funcionando perfectamente, con un ambiente positivo y seguro.</td>
+                <td contenteditable="true">"Son herramientas que te cuidan, respaldan y dan seguridad."</td>
+                <td contenteditable="true"></td>
+            </tr>
+             <tr>
+                <td rowspan="3" class="escena-td" contenteditable="true">ESCENA 28: MENSAJE FINAL<br>(10 seg)</td>
+                <td>82</td>
+                <td contenteditable="true">Close-up - Juan y Salvador chocando puños con una sonrisa sincera.</td>
+                <td contenteditable="true">"Tú también eres parte del cambio."</td>
+                <td rowspan="3" class="vo-original-td" contenteditable="true">"En Ripley, hacer las cosas bien es un compromiso de todos... estás protegiéndote a ti mismo, fortaleciendo a tu equipo y construyendo un lugar aún mejor para trabajar... ¡Gracias por ser parte del cambio!"</td>
+                <td contenteditable="true">Tú también eres parte del cambio.</td>
             </tr>
             <tr>
-                <td>82</td>
-                <td>Texto en pantalla - "TÚ TAMBIÉN ERES PARTE DEL CAMBIO" en tipografía destacada.</td>
-                <td>"Construimos un lugar mejor con seguridad y confianza. ¡Gracias!"</td>
-                <td>TÚ TAMBIÉN ERES PARTE DEL CAMBIO</td>
+                <td>83</td>
+                <td contenteditable="true">Plano general - Logo Ripley en grande y llamativo.</td>
+                <td contenteditable="true">"Al seguir estas reglas, te proteges y fortaleces al equipo."</td>
+                <td contenteditable="true"></td>
+            </tr>
+            <tr>
+                <td>84</td>
+                <td contenteditable="true">Texto en pantalla - "TÚ TAMBIÉN ERES PARTE DEL CAMBIO" en tipografía destacada.</td>
+                <td contenteditable="true">"Construimos un lugar mejor con seguridad y confianza. ¡Gracias!"</td>
+                <td contenteditable="true">TÚ TAMBIÉN ERES PARTE DEL CAMBIO</td>
             </tr>
 
         </tbody>
